@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# Crypto
+DEX Trading UI — GoQuant assignment
+>>>>>>> cebd8958753135b46821c48bad06e42a19277921
