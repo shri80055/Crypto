@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+
+h1, h2, h3, h4, h5, h6 {
+   font-family: "Prosto One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p, li, a, span, div, button {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@layer components {
+  .glass {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.04);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.55);
+  }
+
+  .magic-accent {
+    background: linear-gradient(90deg, #FF8C59 0%, #FFB37A 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .soft-glow {
+    box-shadow: 0 12px 40px rgba(255,140,89,0.08), inset 0 -6px 24px rgba(0,0,0,0.3);
+  }
+}
+
+/* small animation helper (fallback for non-GSAP) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
+
+.glass {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(10px);
+}
+
+/* 
+.glass {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.bg-gradient-hero {
+  background: radial-gradient(1200px 400px at 10% 20%, rgba(255, 148, 71, 1.08) 0%, transparent 10%),
+              radial-gradient(800px 300px at 90% 60%, rgba(143, 23, 9, 1) 0%, transparent 25%),
+              linear-gradient(180deg, #0b0908 0%, #1a0f0e 40%, #2b120f 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg,#ffb199,#ff6a3d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.bg-dark-section {
+  background: linear-gradient(180deg, #0e0b0a 0%, #1a1412 40%, #120c0a 100%);
+}
+.blur-3xl {
+  filter: blur(48px);
+}
+
+.glass {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+:root {
+  --primary-400: #ff7a4d;
+}
+
+img.logo-invert {
+  filter: invert(0.9) brightness(0.9);
+} */
